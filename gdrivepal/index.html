@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>GDrivePal · 鸿蒙云盘文件管理</title><link rel="icon" href="icon.png"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="sky">
+<header class="wrap"><a class="brand" href="./"><img alt="" width="42" height="42" src="icon.png">GDrivePal</a>
+<nav><a href="privacy.html">隐私政策</a><a class="feedback" href="https://github.com/fhf2022/fhf2022.github.io/issues">问题反馈 ↗</a><a class="lang" lang="en" href="en.html">English</a>
+</nav>
+</header>
+<section class="hero wrap">
+<div class="intro">
+<div class="status">免费应用 · 开发测试中
+</div><h1>在鸿蒙上管理<br><span>你的云端文件</span></h1>
+<p class="lead">GDrivePal 是为 HarmonyOS 设计的第三方 Google Drive™ 客户端。在手机、平板和电脑上整理文件、阅读文档，随时查看离线副本。
+</p>
+<div class="links"><a class="cta" href="#access">了解访问权限 ↓</a><a href="privacy.html">隐私政策 →</a>
+</div>
+</div>
+<div class="art" role="img" aria-label="界面示意图，云端硬盘中的文件夹、文档、表格和照片"><svg class="orbit" viewBox="0 0 800 410"><ellipse cx="400" cy="205" rx="386" ry="127" fill="none" stroke="#ffffff99" stroke-width="1.5" transform="rotate(-22 400 205)"/><ellipse cx="400" cy="205" rx="373" ry="134" fill="none" stroke="#fff8" transform="rotate(-25 400 205)"/></svg>
+<div class="window">
+<div class="rail">
+<div class="navline"><img src="icon.png" alt="">Drive
+</div>
+<div class="navline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3z"/></svg>首页
+</div>
+<div class="navline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 3.1 6.55 7.2 1-5.15 5.1 1.2 7.1L12 18.3l-6.35 3.45 1.2-7.1L1.7 9.55l7.2-1z"/></svg>星标
+</div>
+<div class="navline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.7"/><path d="M2 20a7 7 0 0 1 14 0m0-16a4 4 0 0 1 0 8m2 2q4 1 4 6"/></svg>共享
+</div>
+<div class="navline on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7q0-2 2-2h5l3 3h8q2 0 2 2v8q0 2-2 2H4q-2 0-2-2z"/></svg>文件
+</div>
+<div class="navline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg>最近访问
+</div>
+<div class="navline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>离线文件
+</div>
+</div>
+<div>
+<div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg><b>我的云端硬盘</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></svg><i></i>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="#ed9d37" d="M1 6q0-2 2-2h6l3 3h9q2 0 2 2v8H1z"/><rect x="1" y="8" width="22" height="13" rx="2.3" fill="#ffc657" stroke="none"/></svg>旅行计划<small></small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke="none" fill="#ed9d37" d="M1 6q0-2 2-2h6l3 3h9q2 0 2 2v8H1z"/><rect x="1" y="8" width="22" height="13" rx="2.3" fill="#ffc657" stroke="none"/></svg>设计资料<small></small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5" fill="#5589ec" stroke="none"/><path d="M8 8h8M8 12h8M8 16h5" stroke="white"/></svg>海岛漫游手记<small></small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5" fill="#21a381" stroke="none"/><path d="M7.5 8h9v9h-9zM12 8v9m-4.5-4.5h9" stroke="white" stroke-width="1.3"/></svg>行程预算<small></small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="18" rx="3" fill="#a377dc" stroke="none"/><circle fill="white" stroke="none" r="2" cx="8" cy="9"/><path stroke="white" d="m5 17 4-4 2 2 4-5 4 6"/></svg>海边的清晨.jpg<small>2.4 MB</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+<div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2.5" fill="#5589ec" stroke="none"/><path d="M8 8h8M8 12h8M8 16h5" stroke="white"/></svg>阅读清单.md<small>8 KB</small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path stroke-width="3.5" d="M5 12h.01M12 12h.01M19 12h.01"/></svg>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<main>
+<div class="wrap">
+<section class="features">
+<div class="feature">
+<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7q0-2 2-2h5l3 3h8q2 0 2 2v8q0 2-2 2H4q-2 0-2-2z"/></svg>整理已有文件
+</h3>
+<p>按名称搜索，查看最近访问、星标和与我共享的文件。移动或重命名文件，也能从回收站恢复。
+</p>
+</div>
+<div class="feature">
+<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6Q6 3 2 5v14q5-2 10 1 5-3 10-1V5q-4-2-10 1v14"/></svg>直接阅读文档
+</h3>
+<p>打开 Google 文档、表格和 Markdown。在表格里缩放、查找和切换工作表。
+</p>
+</div>
+<div class="feature">
+<h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4q0 2 2 2h14q2 0 2-2v-4"/></svg>带上离线副本
+</h3>
+<p>出发前，把选中的文件保存在这台设备上。移除离线副本时，云端原件会保留。
+</p>
+</div>
+</section>
+<section class="access" id="access">
+<h2>为什么需要云盘权限？
+</h2>
+<div>
+<p>你可以在打开文件前搜索整个云盘，包括在其他应用中创建的文件。为此，GDrivePal 请求查看、创建、修改和删除全部 Google 云端硬盘文件的权限。重命名、移动和移入回收站会改变云端内容。
+</p>
+<p>授权在系统浏览器里完成，设备直接连接 Google。开发者不接收你的文件或令牌。你可以在应用的“账号与授权”中撤销访问。
+</p>
+<p><a href="privacy.html">查看隐私政策与数据删除方式 →</a>
+</p>
+</div>
+</section>
+</div>
+</main>
+<footer class="wrap"><span>由 fhf2022 独立开发，与 Google 无隶属关系。</span>
+<nav><a href="privacy.html">隐私政策</a><a href="https://github.com/fhf2022/fhf2022.github.io/issues">问题反馈 ↗</a>
+</nav>
+</footer>
+</body></html>
